@@ -1,0 +1,25 @@
+# VisionHealth-Watch - Dépendances
+# Interface utilisateur
+streamlit>=1.28.0
+
+# API Google Gemini
+google-generativeai>=0.8.0
+
+# Traitement des flux RSS
+feedparser>=6.0.10
+
+# Extraction de contenu web
+newspaper3k>=0.2.8
+trafilatura>=1.6.0
+
+# Utilitaires
+python-dotenv>=1.0.0
+requests>=2.31.0
+beautifulsoup4>=4.12.0
+lxml>=4.9.0
+
+# Base de données
+# SQLite est inclus dans Python standard
+
+# Traduction et NLP
+deep-translator>=1.11.4
